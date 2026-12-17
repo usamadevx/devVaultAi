@@ -12,10 +12,10 @@ the note-embedding queue.
 ```bash
 pnpm install
 cp .env.example .env.local
-pnpm dev --port 3001
+pnpm dev
 ```
 
-The frontend runs at `http://localhost:3001`. Start the backend and its
+The frontend runs at `http://localhost:3000`. Start the backend and its
 database, Redis, and AI dependencies separately; the default API base is
 `http://localhost:5000/v1`.
 

@@ -51,10 +51,10 @@ In another terminal, install frontend dependencies and start the dashboard:
 ```bash
 cd frontend
 pnpm install
-pnpm dev --port 3001
+pnpm dev
 ```
 
-Open [http://localhost:3001/dashboard](http://localhost:3001/dashboard).
+Open [http://localhost:3000/dashboard](http://localhost:3000/dashboard).
 
 ## Ollama models
 
