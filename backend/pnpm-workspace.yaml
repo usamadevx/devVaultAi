@@ -1,0 +1,7 @@
+allowBuilds:
+  '@prisma/engines': true
+  msgpackr-extract: true
+  prisma: true
+permissions:
+  ai:
+    skills: true

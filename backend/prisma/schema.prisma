@@ -1,0 +1,29 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+
+model Notes {
+  id        String   @id @default(uuid())
+  title     String
+  content   String
+  tags      String[] @default([])
+  noteChunks NoteChunk[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+
+model NoteChunk {
+  id        String                      @id @default(uuid())
+  noteId    String
+  note      Notes                       @relation(fields: [noteId], references: [id], onDelete: Cascade)
+  content   String
+  embedding Unsupported("vector(768)")
+  createdAt DateTime                    @default(now())
+}

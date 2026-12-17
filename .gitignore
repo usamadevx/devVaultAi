@@ -1,0 +1,13 @@
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules/
+**/.next/
+**/dist/
+**/build/
+**/*.tsbuildinfo
+backend/src/generated/prisma/
+.agents/
+.claude/
+**/.github/skills/
+skills-lock.json
